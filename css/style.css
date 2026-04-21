@@ -1,0 +1,141 @@
+ *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f5f5f5;
+      font-family: 'DM Sans', sans-serif;
+    }
+ 
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+ 
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #1a1a1a;
+    }
+ 
+    /* STATUS */
+    .status {
+      font-size: 16px;
+      font-weight: 500;
+      color: #555;
+      height: 24px;
+      id: "status";
+    }
+ 
+    /* TABULEIRO */
+    .board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      grid-template-rows: repeat(3, 100px);
+    }
+ 
+    .cell {
+      width: 100px;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      transition: background .15s;
+      color: #1a1a1a;
+    }
+ 
+    .cell:hover {
+      background: rgba(0,0,0,0.04);
+    }
+ 
+    /* Bordas internas do tabuleiro */
+    .cell:nth-child(1),
+    .cell:nth-child(2),
+    .cell:nth-child(3) { border-bottom: 3px solid #1a1a1a; }
+ 
+    .cell:nth-child(4),
+    .cell:nth-child(5),
+    .cell:nth-child(6) { border-bottom: 3px solid #1a1a1a; }
+ 
+    .cell:nth-child(1),
+    .cell:nth-child(4),
+    .cell:nth-child(7) { border-right: 3px solid #1a1a1a; }
+ 
+    .cell:nth-child(2),
+    .cell:nth-child(5),
+    .cell:nth-child(8) { border-right: 3px solid #1a1a1a; }
+ 
+    .cell.x { color: #e03030; }
+    .cell.o { color: #2a7ae2; }
+ 
+    /* PLACAR */
+    .placar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+ 
+    .placar h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+ 
+    .placar-itens {
+      display: flex;
+      gap: 40px;
+    }
+ 
+    .placar-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+ 
+    .placar-item .simbolo-x { color: #e03030; font-size: 22px; }
+    .placar-item .simbolo-o { color: #2a7ae2; font-size: 22px; }
+ 
+    .placar-item span:last-child {
+      font-size: 20px;
+      min-width: 24px;
+      text-align: center;
+    }
+ 
+    /* BOTÃO REINICIAR */
+    .btn-reiniciar {
+      padding: 12px 32px;
+      background: #1a1a1a;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      transition: opacity .2s, transform .15s;
+    }
+ 
+    .btn-reiniciar:hover { opacity: .85; transform: translateY(-1px); }
+    .btn-reiniciar:active { transform: translateY(0); }
+ 
+    /* MENSAGEM VENCEDOR */
+    .mensagem {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1a1a1a;
+      height: 28px;
+      id: "mensagem";
+    }

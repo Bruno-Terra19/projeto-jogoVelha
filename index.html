@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jogo da Velha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+ 
+  <div class="container">
+    <h1>Jogo da Velha</h1>
+ 
+    <p class="status" id="status">Vez do jogador X</p>
+ 
+    <div class="board" id="board">
+      <button class="cell" data-index="0" id="c0"></button>
+      <button class="cell" data-index="1" id="c1"></button>
+      <button class="cell" data-index="2" id="c2"></button>
+      <button class="cell" data-index="3" id="c3"></button>
+      <button class="cell" data-index="4" id="c4"></button>
+      <button class="cell" data-index="5" id="c5"></button>
+      <button class="cell" data-index="6" id="c6"></button>
+      <button class="cell" data-index="7" id="c7"></button>
+      <button class="cell" data-index="8" id="c8"></button>
+    </div>
+ 
+    <p class="mensagem" id="mensagem"></p>
+ 
+    <div class="placar">
+      <h2>Placar</h2>
+      <div class="placar-itens">
+        <div class="placar-item">
+          <span class="simbolo-x">X</span>
+          <span>:</span>
+          <span id="placarX">0</span>
+        </div>
+        <div class="placar-item">
+          <span class="simbolo-o">O</span>
+          <span>:</span>
+          <span id="placarO">0</span>
+        </div>
+      </div>
+    </div>
+ 
+    <button class="btn-reiniciar" id="btnReiniciar">Reiniciar</button>
+  </div>
+ 
+</body>
+</html>
